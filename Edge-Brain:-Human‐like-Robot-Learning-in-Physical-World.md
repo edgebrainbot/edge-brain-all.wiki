@@ -10,3 +10,7 @@ Edge Brain can be viewed as a “peripheral brain” for robots, purpose-built f
 
 
 # Development Timeline 
+-  **Edge Brain 0.0:** Simplex, ACT-R, and Actor-Critc RL.
+-  **Edge Brain 0.5:** Runtime Learning Machine and Real-DRL: Teach and Learn at Runtime
+-  **Edge Brain 1.0:** 
+-  **Edge Brain 2.0:** 
