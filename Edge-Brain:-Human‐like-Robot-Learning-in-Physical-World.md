@@ -4,6 +4,8 @@
 Edge Brain is a “peripheral brain” purpose-built for mobile and safety-critical robotics, such as quadruped robots, humanoid robots, and autonomous vehicles. Edge Brain enables robots to perform human-like runtime learning in a complex physical world, distinguished by features:
 - **Learning \& Doing**
 - **All on Edge**
+- ...
+- ...
 
 
 
